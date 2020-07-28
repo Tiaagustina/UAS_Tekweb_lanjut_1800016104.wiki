@@ -14,11 +14,9 @@ app.module.ts
 ![88657818-ac57e980-d0fc-11ea-9cb2-3bfe9f2fb0a0](https://user-images.githubusercontent.com/62325222/88724929-7c890000-d155-11ea-9d19-9fb7b318f1b5.jpeg)
 
 
-![88657816-abbf5300-d0fc-11ea-9a3a-a184c37db967](https://user-images.githubusercontent.com/62325222/88725223-fa4d0b80-d155-11ea-8a5d-ea3264f2104e.jpeg)
-
-app.routing.ts
-
-api.service.ts
+App.routing.ts
+![88702630-cb26a200-d135-11ea-9487-
+609ce183bf84](https://user-images.githubusercontent.com/62325222/88728560-3a16f180-d15c-11ea-987a-0f4740fa72d6.jpg)
 
 Login.component.html
 
