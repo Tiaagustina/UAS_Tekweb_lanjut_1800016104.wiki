@@ -3,6 +3,7 @@ langkah-langkahnya sebagai berikut:
 
 1. Membuat bagian Front End Angular, dengan mengetikkan code dibawah ini di CMD.
 3. Membuat database
+
 ![20200729_050729](https://user-images.githubusercontent.com/62325222/88727468-e99e9480-d159-11ea-9b59-46e6c44841e7.jpg
 
 2. Menambahkan material di CMD dengan mengetikkan code ng add @angular/material.module.t
@@ -30,7 +31,7 @@ home.component.html
 home.component.css
 
 hapus.component.html
-
+![20200729_045833](https://user-images.githubusercontent.com/62325222/88727654-384c2e80-d15a-11ea-820d-3a542f89d9d6.jpg)
 
 tambah.component.html
 
