@@ -28,6 +28,8 @@ home.component.css
 
 hapus.component.html
 
+![20200729_045833](https://user-images.githubusercontent.com/62325222/88727012-f53d8b80-d158-11ea-9b35-9e5484ebd175.jpg
+
 tambah.component.html
 
 3. Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
