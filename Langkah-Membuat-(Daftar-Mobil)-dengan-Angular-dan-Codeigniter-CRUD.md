@@ -10,10 +10,6 @@ app.module.ts
 ![88657818-ac57e980-d0fc-11ea-9cb2-3bfe9f2fb0a0](https://user-images.githubusercontent.com/62325222/88724929-7c890000-d155-11ea-9d19-9fb7b318f1b5.jpeg)
 
 
-![88657818-ac57e980-d0fc-11ea-9cb2-3bfe9f2fb0a0](https://user-images.githubusercontent.com/62325222/88725152-dd183d00-d155-11ea-9fe1-af1180f9b02d.jpeg)
-
-
-
 ![88657816-abbf5300-d0fc-11ea-9a3a-a184c37db967](https://user-images.githubusercontent.com/62325222/88725223-fa4d0b80-d155-11ea-8a5d-ea3264f2104e.jpeg)
 
 app.routing.ts
