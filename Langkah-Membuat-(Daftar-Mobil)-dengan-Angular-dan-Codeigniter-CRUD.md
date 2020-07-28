@@ -1,8 +1,9 @@
 
 langkah-langkahnya sebagai berikut:
 
-Membuat bagian Front End Angular, dengan mengetikkan code dibawah ini di CMD.
-Menambahkan material di CMD dengan mengetikkan code ng add @angular/material.module.t
+1. Membuat bagian Front End Angular, dengan mengetikkan code dibawah ini di CMD.
+
+2. Menambahkan material di CMD dengan mengetikkan code ng add @angular/material.module.t
 Mengetikkan code di Sublime / Notepad++ seperti :
 app.module.ts
 
@@ -25,8 +26,7 @@ hapus.component.html
 tambah.component.html
 
 Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
-Untuk tampilan halaman utama Novilis sebagai berikut.
-Tampilan untuk menambahkan data novel.
-Untuk tampilan edit novel.
-Tampilan menghapus novel dari Novilis.
-Dibawah ini, Database dari aplikasi Novilis
+Untuk tampilan halaman utama galeri mobil sebagai berikut.
+Tampilan untuk menambahkan data mobil.
+Untuk tampilan edit data mobil.
+Tampilan menghapus data mobil.
