@@ -57,6 +57,21 @@ home.component.html
 
 ![Screenshot_20200729-140715_WhatsApp](https://user-images.githubusercontent.com/62325222/88768347-2774da80-d1a5-11ea-95b6-3b3b5931dded.jpg)
 
+MEMBUAT BACK END CODEIGNITER
+
+1 Download CodeIgniter pindahke ke htdocs ubah menjadi rest-api 
+2. Buat Database localhost/phpmyadmin Tampilan Database database 
+3. Buka File Database.php sesuaikan dengan nama database data1 
+4. coding fungsi api agar koneksi ke database 
+
+BAGIAN INTEGRASI ANGULAR DAN CI
+
+1.Koneksikan Ke Rest Api 
+2.Membuat service api ng g service api 3.coding service api.ts agar connect
+
+
+BAGIAN MELAKUKAN CRUD
+
 13. Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
 
 ![20200729_141932](https://user-images.githubusercontent.com/62325222/88769757-07461b00-d1a7-11ea-8d0b-07099a9795f3.jpg)
