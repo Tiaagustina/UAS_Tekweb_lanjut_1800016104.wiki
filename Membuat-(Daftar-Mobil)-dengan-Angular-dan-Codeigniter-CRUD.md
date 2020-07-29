@@ -29,7 +29,7 @@ LoginComponent,lalu tambahkan objek route di dalam Routes sehingga menjadi seper
 
 5. Membuat desain UI halaman utama
 
-Pertama buka app.component.html hapus semua
+    Pertama buka app.component.html hapus semua
 Ke dua ke file login.component.html kita akan membuat tampilan form login sederhana,berikut kodingannya
 Login.component.html
 
@@ -44,6 +44,10 @@ home.component.html
 
 10. Jangan lupa tambahkan css pada mobil.component.css
 home.component.css
+
+Tampilan login
+
+![88704322-1f328600-d138-11ea-84b7-b619436a5665](https://user-images.githubusercontent.com/62325222/88764233-c64a0880-d19e-11ea-9b10-12f65f179ef1.jpg)
 
 11. hapus.component.html
 ![20200729_045833](https://user-images.githubusercontent.com/62325222/88727654-384c2e80-d15a-11ea-820d-3a542f89d9d6.jpg)
