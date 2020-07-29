@@ -24,18 +24,20 @@ Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingny
 Buka app-routing.module.ts kemudian import
 LoginComponent,lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
 
-![88702630-cb26a200-d135-11ea-9487-
-609ce183bf84](https://user-images.githubusercontent.com/62325222/88728560-3a16f180-d15c-11ea-987a-0f4740fa72d6.jpg)
 
 5. Membuat desain UI halaman utama
 
-    Pertama buka app.component.html hapus semua
+Pertama buka app.component.html hapus semua
 Ke dua ke file login.component.html kita akan membuat tampilan form login sederhana,berikut kodingannya
 Login.component.html
+
+![20200729_132911](https://user-images.githubusercontent.com/62325222/88765077-268d7a00-d1a0-11ea-8e32-0e9c10ead747.jpg)
+
 
 
 6. Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
 Login.component.css
+![20200729_133832](https://user-images.githubusercontent.com/62325222/88766379-20000200-d1a2-11ea-8f51-20118f4d388e.jpg)
 
 8. buka file login.component.ts disini kita akan menambahkan data dan fungsi untuk login ke aplikasi 
 Login.component.ts
@@ -43,13 +45,14 @@ Login.component.ts
 9. Kemudian kita lanjut mengatur tampilan halaman Daftat mob, buka mobil.component.html
 home.component.html
 
-10. Jangan lupa tambahkan css pada mobil.component.css
-home.component.css
+![20200729_133817](https://user-images.githubusercontent.com/62325222/88766392-24c4b600-d1a2-11ea-98bb-8ba507e92845.jpg)
+10. Jangan lupa tambahkan css pada home.component.css
 
-
+![20200729_133817](https://user-images.githubusercontent.com/62325222/88766392-24c4b600-d1a2-11ea-98bb-8ba507e92845.jpg)
 11. hapus.component.html
 
-
+![88702630-cb26a200-d135-11ea-9487-
+609ce183bf84](https://user-images.githubusercontent.com/62325222/88728560-3a16f180-d15c-11ea-987a-0f4740fa72d6.jpg)
 
 12. Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya
 
