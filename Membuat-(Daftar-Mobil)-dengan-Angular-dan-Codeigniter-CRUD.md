@@ -59,7 +59,8 @@ home.component.html
 
 13. Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
 
+![20200729_141932](https://user-images.githubusercontent.com/62325222/88769757-07461b00-d1a7-11ea-8d0b-07099a9795f3.jpg)
 
-![88704322-1f328600-d138-11ea-84b7-b619436a5665](https://user-images.githubusercontent.com/62325222/88764233-c64a0880-d19e-11ea-9b10-12f65f179ef1.jpg)
 14. Untuk tampilan halaman utama galeri mobil sebagai berikut.
-15.
+
+![20200729_142043](https://user-images.githubusercontent.com/62325222/88769769-09a87500-d1a7-11ea-804a-aaa64ebcaadc.jpg)
