@@ -64,3 +64,7 @@ home.component.html
 14. Untuk tampilan halaman utama galeri mobil sebagai berikut.
 
 ![20200729_142043](https://user-images.githubusercontent.com/62325222/88769769-09a87500-d1a7-11ea-804a-aaa64ebcaadc.jpg)
+
+15. Tampilan Tambah Data
+
+![Screenshot_20200729-144342_WhatsApp](https://user-images.githubusercontent.com/62325222/88772000-46c23680-d1aa-11ea-9615-ed14b4031457.jpg)
