@@ -18,12 +18,14 @@ app.module.ts
 ![20200729_133024](https://user-images.githubusercontent.com/62325222/88765067-22615c80-d1a0-11ea-8068-699db3ff9e13.jpg)
 
 4.Mengatur Routing
+
 Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya.
 Buka app-routing.module.ts kemudian import
 LoginComponent,lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
 ![Screenshot_20200729-140030_WhatsApp](https://user-images.githubusercontent.com/62325222/88767693-3444fe80-d1a4-11ea-815a-f99452d83831.jpg)
 
 5.Membuat desain UI halaman utama
+
 Pertama buka app.component.html.
 
 Kedua ke file login.component.html kita akan membuat tampilan form login sederhana,berikut kodingannya
@@ -39,7 +41,7 @@ Login.component.css
 
 ![Screenshot_20200729-135930_WhatsApp](https://user-images.githubusercontent.com/62325222/88767699-360ec200-d1a4-11ea-9fa5-23177fb348d4.jpg)
 
-9. Kemudian kita lanjut mengatur tampilan halaman Daftat mob, buka mobil.component.html
+9. Kemudian kita lanjut mengatur tampilan halaman Daftar mobil, buka 
 home.component.html
 
 ![20200729_133817](https://user-images.githubusercontent.com/62325222/88766392-24c4b600-d1a2-11ea-98bb-8ba507e92845.jpg)
@@ -52,6 +54,8 @@ home.component.html
 609ce183bf84](https://user-images.githubusercontent.com/62325222/88728560-3a16f180-d15c-11ea-987a-0f4740fa72d6.jpg)
 
 12. Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya
+
+![Screenshot_20200729-140715_WhatsApp](https://user-images.githubusercontent.com/62325222/88768347-2774da80-d1a5-11ea-95b6-3b3b5931dded.jpg)
 
 13. Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
 
