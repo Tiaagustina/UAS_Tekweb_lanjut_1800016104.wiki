@@ -46,9 +46,6 @@ home.component.html
 10. Jangan lupa tambahkan css pada mobil.component.css
 home.component.css
 
-Tampilan login
-
-![88704322-1f328600-d138-11ea-84b7-b619436a5665](https://user-images.githubusercontent.com/62325222/88764233-c64a0880-d19e-11ea-9b10-12f65f179ef1.jpg)
 
 11. hapus.component.html
 ![20200729_045833](https://user-images.githubusercontent.com/62325222/88727654-384c2e80-d15a-11ea-820d-3a542f89d9d6.jpg)
@@ -59,5 +56,8 @@ Tampilan login
 
 
 13. Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
+
+
+![88704322-1f328600-d138-11ea-84b7-b619436a5665](https://user-images.githubusercontent.com/62325222/88764233-c64a0880-d19e-11ea-9b10-12f65f179ef1.jpg)
 14. Untuk tampilan halaman utama galeri mobil sebagai berikut.
 15.
