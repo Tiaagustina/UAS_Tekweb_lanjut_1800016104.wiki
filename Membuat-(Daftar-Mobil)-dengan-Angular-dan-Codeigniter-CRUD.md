@@ -15,8 +15,8 @@ Mengetikkan code di Sublime / Notepad++
 3. Jangan lupa untuk menambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form.
 app.module.ts
 
-![88657818-ac57e980-d0fc-11ea-9cb2-
-3bfe9f2fb0a0](https://user-images.githubusercontent.com/62325222/88724929-7c890000-d155-11ea-9d19-9fb7b318f1b5.jpeg)
+
+![20200729_133024](https://user-images.githubusercontent.com/62325222/88765067-22615c80-d1a0-11ea-8068-699db3ff9e13.jpg)
 
 4. Mengatur Routing
 
@@ -32,6 +32,7 @@ LoginComponent,lalu tambahkan objek route di dalam Routes sehingga menjadi seper
     Pertama buka app.component.html hapus semua
 Ke dua ke file login.component.html kita akan membuat tampilan form login sederhana,berikut kodingannya
 Login.component.html
+
 
 6. Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
 Login.component.css
