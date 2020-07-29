@@ -15,32 +15,29 @@ Mengetikkan code di Sublime / Notepad++
 3. Jangan lupa untuk menambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form.
 app.module.ts
 
-
 ![20200729_133024](https://user-images.githubusercontent.com/62325222/88765067-22615c80-d1a0-11ea-8068-699db3ff9e13.jpg)
 
-4. Mengatur Routing
-
+4.Mengatur Routing
 Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya.
 Buka app-routing.module.ts kemudian import
 LoginComponent,lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
+![Screenshot_20200729-140030_WhatsApp](https://user-images.githubusercontent.com/62325222/88767693-3444fe80-d1a4-11ea-815a-f99452d83831.jpg)
 
+5.Membuat desain UI halaman utama
+Pertama buka app.component.html.
 
-5. Membuat desain UI halaman utama
-
-Pertama buka app.component.html hapus semua
-Ke dua ke file login.component.html kita akan membuat tampilan form login sederhana,berikut kodingannya
+Kedua ke file login.component.html kita akan membuat tampilan form login sederhana,berikut kodingannya
 Login.component.html
 
 ![20200729_132911](https://user-images.githubusercontent.com/62325222/88765077-268d7a00-d1a0-11ea-8e32-0e9c10ead747.jpg)
-
-
 
 6. Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
 Login.component.css
 ![20200729_133832](https://user-images.githubusercontent.com/62325222/88766379-20000200-d1a2-11ea-8f51-20118f4d388e.jpg)
 
 8. buka file login.component.ts disini kita akan menambahkan data dan fungsi untuk login ke aplikasi 
-Login.component.ts
+
+![Screenshot_20200729-135930_WhatsApp](https://user-images.githubusercontent.com/62325222/88767699-360ec200-d1a4-11ea-9fa5-23177fb348d4.jpg)
 
 9. Kemudian kita lanjut mengatur tampilan halaman Daftat mob, buka mobil.component.html
 home.component.html
