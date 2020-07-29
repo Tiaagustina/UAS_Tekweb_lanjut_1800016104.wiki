@@ -48,7 +48,6 @@ home.component.css
 
 
 11. hapus.component.html
-![20200729_045833](https://user-images.githubusercontent.com/62325222/88727654-384c2e80-d15a-11ea-820d-3a542f89d9d6.jpg)
 
 12. Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya
 
