@@ -53,9 +53,6 @@ home.component.css
 
 12. Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya
 
-![88704322-1f328600-d138-11ea-84b7-b619436a5665](https://user-images.githubusercontent.com/62325222/88764233-c64a0880-d19e-11ea-9b10-12f65f179ef1.jpg)
-
-
 13. Setelah selesai mengetikkan code, akan muncul tampilan Login nya seperti dibawah ini.
 
 
